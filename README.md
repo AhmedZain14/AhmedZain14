@@ -1,50 +1,23 @@
-# Hi there! I'm Ahmed Zain 👋
-### 🚀 Frontend Developer (HTML5 | CSS3 | JS (ES6) | Bootstrap5)
+<img src="assets/banner.png" alt="Ahmed Zain - Front-End Developer" width="100%">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=007BFF&center=true&vCenter=true&width=600&lines=Building+Responsive+Websites;HTML5+%2F+CSS3+Expert;Js+%2F+Bootstrap5" alt="Typing SVG" />
-</p>
+Computer science graduate from Tanta University (2026), serving in the military until 2027. I'm using that time to rebuild my programming foundations properly instead of collecting tutorials: C++ and problem solving on Mohammed Abu-Hadhoud's roadmap, and front-end work in HTML, CSS, Bootstrap and JavaScript.
 
----
+### Projects
 
-### 👨‍💻 About Me
-- 🇪🇬 Based in **Egypt**.
-- 🛠️ Specialist in creating clean, responsive designs using **Bootstrap**.
-- 🎓 I have completed several templates based on **Elzero Web School** and **Kasper** designs.
-- 🚀 Currently leveling up my **JavaScript** logic.
+| Project | What it is |
+| :--- | :--- |
+| [Bakery](https://ahmedzain14.github.io/Bakery/) | Responsive bakery landing page - HTML, CSS |
+| [Fokir](https://ahmedzain14.github.io/Fokir/) | One-page portfolio site - HTML, CSS |
+| [Movie App](https://ahmedzain14.github.io/Movie-App/) | Movie browser on the TMDB API, with search and categories - HTML, CSS, JavaScript, Bootstrap 5 |
+| [To-Do List](https://ahmedzain14.github.io/To-DO-List-App/) | Task list saved in localStorage, with counters - HTML, CSS, JavaScript, Bootstrap 5 |
+| [Leon Template](https://ahmedzain14.github.io/Html_And_Css_Template_One/) | Agency landing page from Elzero Web School's course - HTML, CSS |
+| [Kasper Template](https://ahmedzain14.github.io/Html_And_Css_Template_Two/) | Creative agency page from Elzero Web School's course - HTML, CSS |
+| [Elzero Template](https://ahmedzain14.github.io/Html_And_Css_Template_Three/) | Multi-section personal site from Elzero Web School's course - HTML, CSS |
 
----
+### Tools I use
 
-### 🛠️ My Tech Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-</p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap"> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
 
----
+### Contact
 
-### 📂 Top Projects
-
-| Project Name | Technology | Link |
-| :--- | :--- | :--- |
-| **Template One (HTML/CSS)** | `HTML` `CSS` | [🔗 View Code](https://github.com/AhmedZain14/Html_And_Css_Template_One) |
-| **Kasper Design (Template Two)** | `HTML` `CSS` | [🔗 View Code](https://github.com/AhmedZain14/Html_And_Css_Template_Two) |
-| **Elzero Design (Template Three)** | `HTML` `CSS` | [🔗 View Code](https://github.com/AhmedZain14/Html_And_Css_Template_Three) |
-| **Movie App Design ** | `HTML` `CSS` `js` | [🔗 View Code](https://ahmedzain14.github.io/Movie-App/) |
-| **To Do List Design ** | `HTML` `CSS` `js` | [🔗 View Code](https://ahmedzain14.github.io/To-DO-List-App/) |
-
----
-
-### 🤝 Let's Connect!
-
-<p align="left">
-<a href="https://www.linkedin.com/in/ahmed-zain-frontend" target="_blank" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:ahmedzainspider74@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://wa.me/201016848664?text=أهلاً%20أحمد%20زين،%20أنا%20دخلت%20على%20بروفايلك%20في%20GitHub%20وحابب%20أتواصل%20معاك%20بخصوص%20فرصة%20عمل%20أو%20تعاون%20مشترك." target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AhmedZain14&label=Profile%20Views&color=25D366&style=flat-square" alt="Visitor Counter" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/ahmed-zain-ghaly/) · [ahmedzainspider74@gmail.com](mailto:ahmedzainspider74@gmail.com)
